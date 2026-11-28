@@ -13,6 +13,8 @@ public class GameController : MonoBehaviour
     //      that the player is required to kick.
     // This variable should be editable from the inspector.
 
+    [SerializeField] private List<GameObject> requiredKickObjects = new List<GameObject>();
+
     private int _commonPoints;
     private int _uncommonPoints;
     private int _rarePoints;

@@ -46,18 +46,16 @@ public class Player : MonoBehaviour
         //jump
         if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
         {
+            _isGrounded = false;
             _rigidbody.linearVelocity = new Vector2(
                 _rigidbody.linearVelocity.x, 
                 _jump);
 
-            if (_isGrounded == false)
+            if (_rigidbody.linearVelocity.y != 0.0f && _isGrounded == false)
             {
-                _animator.SetBool("jump", true);
+                _animator.SetTrigger("jump");
             }
-            else
-            {
-                _animator.SetBool("jump", false);
-            }
+          
         }
 
 
@@ -90,13 +88,13 @@ public class Player : MonoBehaviour
 
         // Either activate left or right kick based on character facing
 
-        if(_spriteRenderer.flipX == true)
+        if(_facingLeft == true)
         {
-            
+            _kickLeft.SetActive(true);
         }
         else
         {
-
+            _kickRight.SetActive(true);
         }
 
     }
@@ -109,16 +107,10 @@ public class Player : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag.Equals("Ground"))
+        if (collision.gameObject.tag.Equals("Ground") || collision.gameObject.tag.Equals("Platform"))
         {
             _isGrounded = true;
         }
-        else
-        {
-            _isGrounded = false;
-
-        }
-
     }
 
 }
