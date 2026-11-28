@@ -28,7 +28,7 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        // left/right
+        // left/right movement + animation
         _rigidbody.linearVelocity = new Vector2(
             Input.GetAxis("Horizontal") * _speed, 
             _rigidbody.linearVelocity.y);
@@ -43,8 +43,8 @@ public class Player : MonoBehaviour
         }
 
 
-        //jump
-        if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
+        //jump movement + animation
+        if (Input.GetKey(KeyCode.W) && _isGrounded || Input.GetKey(KeyCode.UpArrow) && _isGrounded)
         {
             _isGrounded = false;
             _rigidbody.linearVelocity = new Vector2(

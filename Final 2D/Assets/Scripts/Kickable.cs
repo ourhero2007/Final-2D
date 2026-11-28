@@ -26,6 +26,7 @@ public class Kickable : MonoBehaviour
         _wasKicked = true;
 
         // Add the input force to the rigidbody to make the item fly.
+        _rigidbody.linearVelocity = Vector3.up;
 
         // Let the GameController know this object was kicked.
     }
