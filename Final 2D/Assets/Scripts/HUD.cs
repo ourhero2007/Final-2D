@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using TMPro;
+using Unity.ProjectAuditor.Editor.Core;
 using UnityEngine;
 
 public class HUD : MonoBehaviour
@@ -7,9 +8,9 @@ public class HUD : MonoBehaviour
     [SerializeField] private Transform _checklistParent;
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
     // Add member variables for all of the Text you'll need to update.
-    private string _timeText;
-    private string _pointsText;
-    private string _rarityText; 
+    [SerializeField] private TextMeshProUGUI _timeText;
+    [SerializeField] private TextMeshProUGUI _pointsText;
+    [SerializeField] private TextMeshProUGUI _rarityText; 
     private List<ChecklistItemUI> _checklistItems;
 
     // ------------------------------------------------------------------------
@@ -17,12 +18,16 @@ public class HUD : MonoBehaviour
     {
         // For every entry in 'items',
         //      create a new ChecklistItemUI GameObject.
-        
-
         // Set its parent to _checklistParent.
-
         // Use the correct method in ChecklistItemUI to setup its required item.
-        
+
+        foreach (GameObject item in items)
+        {
+            GameObject createItem = Instantiate(_checklistItemPrefab.gameObject);
+            createItem.transform.SetParent(_checklistParent.transform);
+
+            item.GetComponent<ChecklistItemUI>().SetItem(item);
+        }
         
     }
 
@@ -44,5 +49,6 @@ public class HUD : MonoBehaviour
     public void UpdateTimerText (float timeLeft)
     {
         // Update the timer text.
+        _timeText.text = "" + timeLeft;
     }
 }

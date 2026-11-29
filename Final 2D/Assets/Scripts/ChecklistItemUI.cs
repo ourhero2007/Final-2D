@@ -16,14 +16,14 @@ public class ChecklistItemUI : MonoBehaviour
         _requiredItem = itemObject;
 
         // Change our item sprite to the itemObject's SpriteRenderer's sprite.
-        
+        _itemImage.sprite = _requiredItem.GetComponent<SpriteRenderer>().sprite;
     }
 
     // ------------------------------------------------------------------------
     public void FoundItem ()
     {
         // Change our checkbox sprite to the filled checkbox version.
-
+        _checkImage.sprite = _filledCheckSprite;
     }
 
 }
