@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 // Write a timer that destroys the gameobject it's attached to when time is up.
@@ -19,6 +20,7 @@ public class TimedDestroy : MonoBehaviour
         {
             Destroy(gameObject);
         }
+      
     }
 
 }

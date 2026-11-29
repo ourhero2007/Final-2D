@@ -16,7 +16,7 @@ public class GameController : MonoBehaviour
     [SerializeField] private List<GameObject> _requiredKickObjects = new List<GameObject>();
 
     private int _commonPoints;
-    private int _uncommonPoints;
+    private int _epicPoints;
     private int _rarePoints;
     private float _timeRemaining;
     private bool _runGame;
@@ -56,9 +56,9 @@ public class GameController : MonoBehaviour
         SetGameEnabled(true);
 
         _commonPoints = 0;
-        _uncommonPoints = 0;
         _rarePoints = 0;
-        _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
+        _epicPoints = 0;
+        _hud.UpdatePointsText(_commonPoints, _rarePoints, _epicPoints);
 
         _timeRemaining = _maxTimeSeconds;
         _hud.UpdateTimerText(_timeRemaining);
@@ -98,8 +98,6 @@ public class GameController : MonoBehaviour
         // Based on the rarity of the object kicked, change the number of points
         //      for that rarity category.
         
-
         // Tell the HUD what item was kicked, and how many points we now have.
-        
     }
 }

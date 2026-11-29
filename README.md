@@ -9,7 +9,7 @@ Tell me about a technical problem you encountered while building your final and 
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+Report for @randomroll: hey, i playtested your build and it looks pretty great so far! other than the double-kick bug (i also have that one smh) i found a bug where on the small platform above the chocolate with the green background, I was unable to jump for a period of time (but I was able to walk). i don't know how repeatable it is because i tried again and it didn't happen, but there's something. other than that i'd suggest adding more items but im sure ur planning to do that for part 2.
 
 #### Report 2
 TODO.

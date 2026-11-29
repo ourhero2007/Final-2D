@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using TMPro;
-using Unity.ProjectAuditor.Editor.Core;
 using UnityEngine;
 
 public class HUD : MonoBehaviour
@@ -9,8 +8,9 @@ public class HUD : MonoBehaviour
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
     // Add member variables for all of the Text you'll need to update.
     [SerializeField] private TextMeshProUGUI _timeText;
-    [SerializeField] private TextMeshProUGUI _pointsText;
-    [SerializeField] private TextMeshProUGUI _rarityText; 
+    [SerializeField] private TextMeshProUGUI _commonText;
+    [SerializeField] private TextMeshProUGUI _rareText;
+    [SerializeField] private TextMeshProUGUI _epicText;
     private List<ChecklistItemUI> _checklistItems;
 
     // ------------------------------------------------------------------------
@@ -26,7 +26,7 @@ public class HUD : MonoBehaviour
             GameObject createItem = Instantiate(_checklistItemPrefab.gameObject);
             createItem.transform.SetParent(_checklistParent.transform);
 
-            item.GetComponent<ChecklistItemUI>().SetItem(item);
+            GetComponent<ChecklistItemUI>().SetItem(item);
         }
         
     }
@@ -40,9 +40,12 @@ public class HUD : MonoBehaviour
     }
 
     // ------------------------------------------------------------------------
-    public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
+    public void UpdatePointsText (int commonPoints, int rarePoints, int epicPoints)
     {
         // Update all of the text.
+        _commonText.text = "common: " + commonPoints;
+        _rareText.text = "rare: " + rarePoints;
+        _epicText.text = "epic: " + epicPoints;
     }
 
     // ------------------------------------------------------------------------

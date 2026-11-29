@@ -34,9 +34,10 @@ public class KickAttack : MonoBehaviour
     //      if so, Kick it!
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.Equals(GetComponent<Kickable>()))
+        Kickable objectKicked = collision.gameObject.GetComponent<Kickable>();
+        if(objectKicked != null)
         {
-            GetComponent<Kickable>().Kick(_kickAmount);
+            objectKicked.Kick(_kickAmount);
             Debug.Log("kicked!");
         }
     }

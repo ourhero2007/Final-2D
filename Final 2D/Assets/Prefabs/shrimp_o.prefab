@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 834562475117832503}
   - component: {fileID: 5531934105386599092}
   - component: {fileID: 4928675603555317939}
-  - component: {fileID: 1168810244060036452}
   m_Layer: 0
   m_Name: shrimp_o
   m_TagString: Untagged
@@ -137,7 +136,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 834562475117832503}
   _explosionVfxPrefab: {fileID: 6059902640376168631, guid: 4fcb2e86f5a80434d9eb5ab1da176503, type: 3}
-  _objectRarity: 
+  _objectRarity: 3
 --- !u!70 &4928675603555317939
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -175,19 +174,3 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 1, y: 1}
   m_Direction: 0
---- !u!114 &1168810244060036452
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7190608979856066536}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b99ee561287a4b2087137a15f84691a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ChecklistItemUI
-  _itemImage: {fileID: 0}
-  _checkImage: {fileID: 0}
-  _filledCheckSprite: {fileID: 21300000, guid: dc52013a637e24841b75c9350cbc3e38, type: 3}
-  _requiredItem: {fileID: 0}
