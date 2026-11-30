@@ -156,8 +156,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 1, y: 1}
+  m_Offset: {x: 0.010006428, y: 0.021552742}
+  m_Size: {x: 0.7121172, y: 0.83681476}
   m_Direction: 0
 --- !u!114 &-3593494016102672099
 MonoBehaviour:
@@ -173,4 +173,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 0}
   _explosionVfxPrefab: {fileID: 6059902640376168631, guid: 4fcb2e86f5a80434d9eb5ab1da176503, type: 3}
-  _objectRarity: common
+  _objectRarity: 0

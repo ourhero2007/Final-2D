@@ -30,8 +30,8 @@ public class Kickable : MonoBehaviour
         // Let the GameController know this object was kicked.
         // Set the 'was kicked' flag.
 
-        _rigidbody.AddForce(force);
-        _gameController.Kicked();
+        _rigidbody.AddForce(force * 10, ForceMode2D.Impulse);
+        _gameController.Kicked(gameObject, _objectRarity);
         _wasKicked = true;
     }
 

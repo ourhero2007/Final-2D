@@ -11,7 +11,7 @@ public class HUD : MonoBehaviour
     [SerializeField] private TextMeshProUGUI _commonText;
     [SerializeField] private TextMeshProUGUI _rareText;
     [SerializeField] private TextMeshProUGUI _epicText;
-    private List<ChecklistItemUI> _checklistItems;
+    private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();
 
     // ------------------------------------------------------------------------
     public void SetRequiredItems (List<GameObject> items)
@@ -23,10 +23,12 @@ public class HUD : MonoBehaviour
 
         foreach (GameObject item in items)
         {
-            GameObject createItem = Instantiate(_checklistItemPrefab.gameObject);
+            Debug.Log("item");
+            ChecklistItemUI createItem = Instantiate(_checklistItemPrefab);
             createItem.transform.SetParent(_checklistParent.transform);
+            createItem.SetItem(item);
+            _checklistItems.Add(createItem);
 
-            GetComponent<ChecklistItemUI>().SetItem(item);
         }
         
     }
@@ -37,6 +39,16 @@ public class HUD : MonoBehaviour
         // Find the ChecklistItem in _checklistItems whose required item is the
         //      'item' input for this method.
         // Tell that item we found it!
+        foreach(ChecklistItemUI checklistItem in _checklistItems)
+        {
+            if(checklistItem._requiredItem == item)
+            {
+                checklistItem.FoundItem();
+                Debug.Log("found it!");
+            }
+
+        }
+
     }
 
     // ------------------------------------------------------------------------

@@ -92,12 +92,13 @@ public class GameController : MonoBehaviour
     // ------------------------------------------------------------------------
     // You will need to ADD PARAMETERS to this method to represent the GameObject
     //  kicked and the rarity of that object.
-    public void Kicked()
+    public void Kicked(GameObject itemKicked, itemRarity rarity)
     {
         // Use a switch statement.
         // Based on the rarity of the object kicked, change the number of points
         //      for that rarity category.
-        
+
         // Tell the HUD what item was kicked, and how many points we now have.
+        _hud.KickedItem(itemKicked);
     }
 }

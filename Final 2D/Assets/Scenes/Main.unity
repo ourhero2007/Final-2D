@@ -671,7 +671,7 @@ PrefabInstance:
     - target: {fileID: -2687859870822139451, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
       propertyPath: _rigidbody
       value: 
-      objectReference: {fileID: 905572209}
+      objectReference: {fileID: 834587753}
     - target: {fileID: 445428683417167223, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
       propertyPath: m_Name
       value: mushroom5_3
@@ -11543,6 +11543,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9033205939878919805, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
   m_PrefabInstance: {fileID: 2076483863}
   m_PrefabAsset: {fileID: 0}
+--- !u!50 &426729721 stripped
+Rigidbody2D:
+  m_CorrespondingSourceObject: {fileID: 2915378841121139757, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
+  m_PrefabInstance: {fileID: 2076483863}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &435332886
 GameObject:
   m_ObjectHideFlags: 0
@@ -11573,10 +11578,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1760249800}
-  - {fileID: 1849146867}
-  - {fileID: 1840191898}
+  m_Children: []
   m_Father: {fileID: 607836670}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.86641675, y: 0}
@@ -13052,7 +13054,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HUD
   _checklistParent: {fileID: 435332887}
-  _checklistItemPrefab: {fileID: -4517087192084689153, guid: 8dc012db695c7d54d87da15212463ac3, type: 3}
+  _checklistItemPrefab: {fileID: 1846228832802160647, guid: 1ea497896c953644fa16a405df6d209e, type: 3}
   _timeText: {fileID: 597781526}
   _commonText: {fileID: 704739488}
   _rareText: {fileID: 1558351181}
@@ -13787,6 +13789,11 @@ Transform:
 --- !u!4 &834587750 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9033205939878919805, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
+  m_PrefabInstance: {fileID: 156510165}
+  m_PrefabAsset: {fileID: 0}
+--- !u!50 &834587753 stripped
+Rigidbody2D:
+  m_CorrespondingSourceObject: {fileID: 2915378841121139757, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
   m_PrefabInstance: {fileID: 156510165}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &835521796
@@ -19517,6 +19524,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9033205939878919805, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
   m_PrefabInstance: {fileID: 1932232898}
   m_PrefabAsset: {fileID: 0}
+--- !u!50 &1585791153 stripped
+Rigidbody2D:
+  m_CorrespondingSourceObject: {fileID: 2915378841121139757, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
+  m_PrefabInstance: {fileID: 1932232898}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1609268544
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19884,98 +19896,6 @@ Transform:
   - {fileID: 291468517}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1760249796
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1760249800}
-  - component: {fileID: 1760249799}
-  - component: {fileID: 1760249797}
-  - component: {fileID: 1760249798}
-  m_Layer: 5
-  m_Name: Checkbox1
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1760249797
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1760249796}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: abc1baa9f6dd44a6383a260309685d72, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!114 &1760249798
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1760249796}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b99ee561287a4b2087137a15f84691a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ChecklistItemUI
-  _itemImage: {fileID: 0}
-  _checkImage: {fileID: 1840191900}
-  _filledCheckSprite: {fileID: 21300000, guid: dc52013a637e24841b75c9350cbc3e38, type: 3}
-  _requiredItem: {fileID: 866461086}
---- !u!222 &1760249799
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1760249796}
-  m_CullTransparentMesh: 1
---- !u!224 &1760249800
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1760249796}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 435332887}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 50, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!4 &1833357996 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5056356411463347801, guid: 56d5db92208ae164ca1ee10821c223b8, type: 3}
@@ -20117,190 +20037,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1834185482}
-  m_CullTransparentMesh: 1
---- !u!1 &1840191897
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1840191898}
-  - component: {fileID: 1840191901}
-  - component: {fileID: 1840191900}
-  - component: {fileID: 1840191899}
-  m_Layer: 5
-  m_Name: Checkbox3
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1840191898
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1840191897}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 435332887}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 50, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1840191899
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1840191897}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b99ee561287a4b2087137a15f84691a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ChecklistItemUI
-  _itemImage: {fileID: 0}
-  _checkImage: {fileID: 1760249797}
-  _filledCheckSprite: {fileID: 21300000, guid: dc52013a637e24841b75c9350cbc3e38, type: 3}
-  _requiredItem: {fileID: 830301821}
---- !u!114 &1840191900
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1840191897}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: abc1baa9f6dd44a6383a260309685d72, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1840191901
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1840191897}
-  m_CullTransparentMesh: 1
---- !u!1 &1849146866
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1849146867}
-  - component: {fileID: 1849146870}
-  - component: {fileID: 1849146869}
-  - component: {fileID: 1849146868}
-  m_Layer: 5
-  m_Name: Checkbox2
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1849146867
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1849146866}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 435332887}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 50, y: 50}
-  m_Pivot: {x: 0.49999994, y: 0.5}
---- !u!114 &1849146868
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1849146866}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b99ee561287a4b2087137a15f84691a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ChecklistItemUI
-  _itemImage: {fileID: 0}
-  _checkImage: {fileID: 1849146869}
-  _filledCheckSprite: {fileID: 21300000, guid: dc52013a637e24841b75c9350cbc3e38, type: 3}
-  _requiredItem: {fileID: 1072491431}
---- !u!114 &1849146869
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1849146866}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: abc1baa9f6dd44a6383a260309685d72, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1849146870
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1849146866}
   m_CullTransparentMesh: 1
 --- !u!1 &1859441664
 GameObject:
@@ -20814,7 +20550,7 @@ PrefabInstance:
     - target: {fileID: -2687859870822139451, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
       propertyPath: _rigidbody
       value: 
-      objectReference: {fileID: 95912170}
+      objectReference: {fileID: 1585791153}
     - target: {fileID: 445428683417167223, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
       propertyPath: m_Name
       value: mushroom5_5
@@ -21076,7 +20812,7 @@ PrefabInstance:
     - target: {fileID: -2687859870822139451, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
       propertyPath: _rigidbody
       value: 
-      objectReference: {fileID: 137403976}
+      objectReference: {fileID: 426729721}
     - target: {fileID: 445428683417167223, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
       propertyPath: m_Name
       value: mushroom5_2
