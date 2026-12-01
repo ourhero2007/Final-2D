@@ -580,7 +580,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Final score: ##'
+  m_text: 'FINAL SCORE: ##'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
   m_sharedMaterial: {fileID: 8934293003593805794, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
@@ -11168,7 +11168,7 @@ MonoBehaviour:
   _startGameUI: {fileID: 2014419989}
   _gameOverUI: {fileID: 1060814027}
   _player: {fileID: 629295612}
-  _maxTimeSeconds: 60
+  _maxTimeSeconds: 45
   _requiredKickObjects:
   - {fileID: 830301821}
   - {fileID: 1072491431}
@@ -11276,7 +11276,7 @@ GameObject:
   - component: {fileID: 337563076}
   - component: {fileID: 337563075}
   m_Layer: 5
-  m_Name: Text_FinalRarePoints
+  m_Name: Text_FinalEpicPoints
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11321,7 +11321,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'rare: ##'
+  m_text: 'epic: ##'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
   m_sharedMaterial: {fileID: 8934293003593805794, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
@@ -11413,7 +11413,7 @@ GameObject:
   - component: {fileID: 364628564}
   - component: {fileID: 364628563}
   m_Layer: 5
-  m_Name: Text_UncommonMultiplier
+  m_Name: Text_RareMultiplier
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11458,7 +11458,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: x 2
+  m_text: x 5
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
   m_sharedMaterial: {fileID: 8934293003593805794, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
@@ -11736,7 +11736,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.880001, y: 1.1100025, z: -10}
+  m_LocalPosition: {x: -0.010002136, y: 1.1100025, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13149,7 +13149,7 @@ Transform:
   m_GameObject: {fileID: 629295606}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -38.45, y: -4.17, z: 0}
+  m_LocalPosition: {x: -36.12, y: -4.17, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -14373,6 +14373,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _gameController: {fileID: 269638587}
+  _commonPointsText: {fileID: 557553919}
+  _rarePointsText: {fileID: 1920789478}
+  _epicPointsText: {fileID: 337563075}
+  _finalPointsText: {fileID: 144208208}
 --- !u!1 &1072491431 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7190608979856066536, guid: 81b71200e8cd27c449f3f539576fb99a, type: 3}
@@ -19913,7 +19917,7 @@ GameObject:
   - component: {fileID: 1834185485}
   - component: {fileID: 1834185484}
   m_Layer: 5
-  m_Name: Text_RareMultiplier
+  m_Name: Text_EpicMultiplier
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19958,7 +19962,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: x 3
+  m_text: x 10
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
   m_sharedMaterial: {fileID: 8934293003593805794, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
@@ -20270,7 +20274,7 @@ GameObject:
   - component: {fileID: 1920789479}
   - component: {fileID: 1920789478}
   m_Layer: 5
-  m_Name: Text_FinalUncommonPoints
+  m_Name: Text_FinalRarePoints
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20315,7 +20319,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'uncommon: ##'
+  m_text: 'rare: ##'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
   m_sharedMaterial: {fileID: 8934293003593805794, guid: c237620f6bc4540e9a9da5ead3956f55, type: 2}
@@ -20600,6 +20604,135 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5a07d408f0c9a17409e54178151bd71a, type: 3}
+--- !u!1 &1932966351
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1932966353}
+  - component: {fileID: 1932966352}
+  m_Layer: 0
+  m_Name: BackgroundMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1932966352
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1932966351}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: e437c0cf94dc30c4f88bd8807d0c16be, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1932966353
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1932966351}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -28.92049, y: -1.5857, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2014419986
 GameObject:
   m_ObjectHideFlags: 0
@@ -21476,3 +21609,4 @@ SceneRoots:
   - {fileID: 1724062649}
   - {fileID: 1740110459}
   - {fileID: 940128132}
+  - {fileID: 1932966353}

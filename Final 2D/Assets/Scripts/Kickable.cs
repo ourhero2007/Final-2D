@@ -3,7 +3,7 @@ using UnityEngine;
 // Add an enum to represent an item's rarity.
 public enum itemRarity
 {
-    common, rare, epic, legendary
+    common, rare, epic
 }
 
 public class Kickable : MonoBehaviour
@@ -15,6 +15,7 @@ public class Kickable : MonoBehaviour
 
     private bool _wasKicked;
     private GameController _gameController;
+    private float inertia = 8.0f;
 
     // ------------------------------------------------------------------------
     // You don't need to code in this method :)
@@ -30,9 +31,13 @@ public class Kickable : MonoBehaviour
         // Let the GameController know this object was kicked.
         // Set the 'was kicked' flag.
 
-        _rigidbody.AddForce(force * 10, ForceMode2D.Impulse);
-        _gameController.Kicked(gameObject, _objectRarity);
-        _wasKicked = true;
+        if(_wasKicked == false)
+        {
+            _rigidbody.AddForce(force * inertia, ForceMode2D.Impulse);
+            _gameController.Kicked(gameObject, _objectRarity);
+            _wasKicked = true;
+        }
+
     }
 
     // ------------------------------------------------------------------------

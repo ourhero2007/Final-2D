@@ -16,9 +16,10 @@ public class TimedDestroy : MonoBehaviour
     private void Update()
     {
         _destroyTimer -= Time.deltaTime;
-        if(_explosionTimeRemaining <= 0.0f)
+        if(_destroyTimer <= 0.0f)
         {
             Destroy(gameObject);
+            Debug.Log("destroy");
         }
       
     }
