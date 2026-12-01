@@ -82,20 +82,20 @@ public class Player : MonoBehaviour
 
     // ------------------------------------------------------------------------
     private void Kick()
-    {
-        // Set animation parameter.
-        _animator.SetTrigger("kick");
+    { 
+            // Set animation parameter.
+            _animator.SetTrigger("kick");
 
-        // Either activate left or right kick based on character facing
+            // Either activate left or right kick based on character facing
 
-        if(_facingLeft == true)
-        {
-            _kickLeft.SetActive(true);
-        }
-        else
-        {
-            _kickRight.SetActive(true);
-        }
+            if (_facingLeft == true)
+            {
+                _kickLeft.SetActive(true);
+            }
+            else
+            {
+                _kickRight.SetActive(true);
+            }
 
     }
 
