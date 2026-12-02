@@ -43,7 +43,11 @@ Bugs: #1: At one point I got stuck in one of the platforms when coming at it fro
 
 ### Milestone 2
 #### Report 1
-TODO.
+- Report from @randomroll: appreciate your music choice lol, heres a couple of bugs i found:
+the explosion vfx and sfx dont play the full thing (animation clip or audio), they get cut off early.
+the movement feels a bit sluggish at times, and i was able to jump off the side of a platform which probably shouldn't happen.
+also for the double kick bug i was able to fix it by using Input.GetKeyDown(KeyCode.Space) rather than Input.GetKey(KeyCode.Space) so the kick only sets the trigger once every time you click space.
+other than those, it seems pretty good!
 
 #### Report 2
 TODO.

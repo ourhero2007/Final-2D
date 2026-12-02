@@ -60,7 +60,7 @@ public class Player : MonoBehaviour
 
 
         //kick
-        if (Input.GetKey(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             Kick();
         }
